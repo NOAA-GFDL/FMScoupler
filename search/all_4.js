@@ -53,7 +53,7 @@ var searchData=
   ['ex_5fu_5fstar_50',['ex_u_star',['../namespaceatm__land__ice__flux__exchange__mod.html#a3faddc34ad457fdb55533bead75ce7f0',1,'atm_land_ice_flux_exchange_mod']]],
   ['ex_5fwind_51',['ex_wind',['../namespaceatm__land__ice__flux__exchange__mod.html#ada77a5490b1ad25fa3ca68f3f81b9548',1,'atm_land_ice_flux_exchange_mod']]],
   ['ex_5fz_5fatm_52',['ex_z_atm',['../namespaceatm__land__ice__flux__exchange__mod.html#a415a43eca092359dca12e46ac24bb0de',1,'atm_land_ice_flux_exchange_mod']]],
-  ['example_53',['example',['../full_2flux__exchange_8_f90.html#main_example',1,'Main Program Example'],['../index.html#Main',1,'Program Example']]],
+  ['example_53',['Example',['../full_2flux__exchange_8_f90.html#main_example',1,'Main Program Example'],['../index.html#Main',1,'Program Example']]],
   ['exch_54',['exch',['../structatm__land__ice__flux__exchange__mod_1_1tracer__exch__ind__type.html#af49ff646f6c5c341f07f96eb556ca3fb',1,'atm_land_ice_flux_exchange_mod::tracer_exch_ind_type']]],
   ['exchange_20configuration_55',['Flux Exchange Configuration',['../flux_exchange_conf.html',1,'']]]
 ];

@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['add_5fdomain_5fdimension_5fdata_0',['add_domain_dimension_data',['../namespaceice__model__mod.html#afd16954e39a95d394843584000c022e4',1,'ice_model_mod::add_domain_dimension_data()'],['../namespacefull__coupler__mod.html#ad3685f6bd34e431206122bde9f327dc2',1,'full_coupler_mod::add_domain_dimension_data()']]],
+  ['add_5fdomain_5fdimension_5fdata_0',['add_domain_dimension_data',['../namespacefull__coupler__mod.html#ad3685f6bd34e431206122bde9f327dc2',1,'full_coupler_mod::add_domain_dimension_data()'],['../namespaceice__model__mod.html#afd16954e39a95d394843584000c022e4',1,'ice_model_mod::add_domain_dimension_data()']]],
   ['albedo_1',['albedo',['../structice__model__mod_1_1ice__data__type.html#a2733a49aafbb2c427d93412ba024c3b6',1,'ice_model_mod::ice_data_type']]],
   ['albedo_5fnir_5fdif_2',['albedo_nir_dif',['../structice__model__mod_1_1ice__data__type.html#a24c89574df66301e6e3b686dcae7229d',1,'ice_model_mod::ice_data_type']]],
   ['albedo_5fnir_5fdir_3',['albedo_nir_dir',['../structice__model__mod_1_1ice__data__type.html#a99a3c37bd29100dbbea9e72ce79f08ec',1,'ice_model_mod::ice_data_type']]],
@@ -11,7 +11,7 @@ var searchData=
   ['alt_5fgustiness_8',['alt_gustiness',['../namespacesurface__flux__mod.html#a338fa27e4d5045147ebf3ee908c60e98',1,'surface_flux_mod']]],
   ['amip_5fice_9',['amip_ice',['../namespaceice__model__mod.html#a5663c456270837d94270cb3e853b8d11',1,'ice_model_mod']]],
   ['amip_5fsst_10',['amip_sst',['../namespaceice__model__mod.html#ad482a1238aba8004d9c21616d04163f3',1,'ice_model_mod']]],
-  ['atm_11',['atm',['../structatm__land__ice__flux__exchange__mod_1_1tracer__ind__type.html#a6958e428760cf729bec6fc2748104d03',1,'atm_land_ice_flux_exchange_mod::tracer_ind_type::atm'],['../structfull__coupler__mod_1_1coupler__components__type.html#a2e38920a1bf3f745decc0b056b489730',1,'full_coupler_mod::coupler_components_type::atm'],['../structfull__coupler__mod_1_1coupler__clock__type.html#a6c6826c6bd3bb9b6c77f265576eb4921',1,'full_coupler_mod::coupler_clock_type::atm']]],
+  ['atm_11',['atm',['../structatm__land__ice__flux__exchange__mod_1_1tracer__ind__type.html#a6958e428760cf729bec6fc2748104d03',1,'atm_land_ice_flux_exchange_mod::tracer_ind_type::atm'],['../structfull__coupler__mod_1_1coupler__clock__type.html#a6c6826c6bd3bb9b6c77f265576eb4921',1,'full_coupler_mod::coupler_clock_type::atm'],['../structfull__coupler__mod_1_1coupler__components__type.html#a2e38920a1bf3f745decc0b056b489730',1,'full_coupler_mod::coupler_components_type::atm']]],
   ['atm_5fland_5fice_5fflux_5fexchange_2ef90_12',['atm_land_ice_flux_exchange.F90',['../atm__land__ice__flux__exchange_8_f90.html',1,'']]],
   ['atm_5fland_5fice_5fflux_5fexchange_5finit_13',['atm_land_ice_flux_exchange_init',['../namespaceatm__land__ice__flux__exchange__mod.html#a0073be7c69ee35c5e9974ee48b95dce2',1,'atm_land_ice_flux_exchange_mod']]],
   ['atm_5fland_5fice_5fflux_5fexchange_5fmod_14',['atm_land_ice_flux_exchange_mod',['../namespaceatm__land__ice__flux__exchange__mod.html',1,'']]],

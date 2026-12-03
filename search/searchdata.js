@@ -6,7 +6,7 @@ var indexSectionsWithContent =
   3: "acfils",
   4: "acdfgilnprsuvx",
   5: "abcdefghijklmnopqrstuvwxz",
-  6: "cefs"
+  6: "cdefimnpstv"
 };
 
 var indexSectionNames =

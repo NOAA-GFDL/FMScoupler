@@ -1,8 +1,10 @@
 \documentclass{article}
+\usepackage{iftex}
 \usepackage{ifthen}
 \usepackage{epsfig}
 \usepackage[utf8]{inputenc}
 \usepackage{xcolor}
+\ifPDFTeX
 \usepackage{newunicodechar}
   \makeatletter
     \def\doxynewunicodechar#1#2{%
@@ -23,14 +25,14 @@
   \doxynewunicodechar{²}{${}^{2}$}% Superscript two
   \doxynewunicodechar{³}{${}^{3}$}% Superscript three
 
+\fi
 \pagestyle{empty}
 \begin{document}
 $k_w$
 \pagebreak
 
-\[
-  F = K_g(c_g - H C_l) = K_l(c_g/H - C_l)
- \]
+\[       F = K_g(c_g - H C_l) = K_l(c_g/H - C_l)
+\]
 \pagebreak
 
 $c_g$
@@ -54,14 +56,12 @@ $g/cm^3$
 $C_{sl}$
 \pagebreak
 
-\[
-    1/K_g = 1/k_g + H/k_l
- \]
+\[         1/K_g = 1/k_g + H/k_l
+\]
 \pagebreak
 
-\[
-    1/K_l = 1/k_l + 1/{Hk_g}
- \]
+\[         1/K_l = 1/k_l + 1/{Hk_g}
+\]
 \pagebreak
 
 $k_g$
