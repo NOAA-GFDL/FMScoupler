@@ -6,6 +6,15 @@ and this project uses `yyyy.rr[.pp]`, where `yyyy` is the year a patch is releas
 `rr` is a sequential release number (starting from `01`), and an optional two-digit
 sequential patch number (starting from `01`).
 
+## [2026.03.01] - 2026-12-03
+
+## Changed
+- Added if statement around root_pe writes in full_coupler_mod (#185)
+
+## [2026.01, 2026.02, 2026.03]
+
+- These were tagged to coincide with the FMS releases. They contain the same code as 2025.04
+
 ## [2025.04] - 2025-09-29
 
 ### Tag Commit Hashes
